@@ -66,6 +66,11 @@ ul.actions.cta { margin-top: 1.75rem; }
 .os-card .actions { justify-content: center; margin-left: 0; }
 .os-card .actions li { padding-left: 0; }
 .os-note { font-size: 0.85rem; margin-bottom: 1.25rem; }
+.panel > .inner.columns.os { flex-wrap: wrap; }
+.panel > .inner.columns.os > .server-link { flex-basis: 100%; width: 100%; margin: 2rem 0 0 0; text-align: center; font-size: 0.85rem; }
+.server-link a { display: inline-flex; align-items: center; gap: 0.5rem; color: #F7F3EC; border-bottom-color: rgba(247, 243, 236, 0.4); }
+.server-link a:hover { border-bottom-color: transparent; }
+.server-link .icon:before { font-size: 1.2rem; }
 .tag { display: inline-block; vertical-align: middle; margin-left: 0.4rem; padding: 0.1rem 0.6rem; border-radius: 1rem; background: #F2A057; color: #1F1A33; font: 500 0.6rem "Inter", sans-serif; letter-spacing: 0.04em; }
 .status { align-self: flex-end; font-size: 0.85rem; }
 
